@@ -1,6 +1,7 @@
 import './App.css'
+import Saudacao from './Componenetes/Saudacao';
 
-const nome = 'Angelo';
+const nome = 'Anderson';
 const logado = false;
 
 function App() {
@@ -12,9 +13,13 @@ function App() {
 
       <h3>Olá meu nome é {nome}</h3>
 
-      <h2>Idade: {10+25}</h2>
+      <h2>Idade: {10+23}</h2>
 
-      {logado ? <p>Usuário logado</p> : <p>Faça login para acessar o conteúdo</p>}
+      
+
+      <Saudacao
+      logado={logado}
+      />
 
     </>
   )
